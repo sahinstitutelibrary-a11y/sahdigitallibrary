@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Human Anatomy",
+    "author": "Gray",
+    "ddc": "611",
+    "accession": "1001",
+    "pdf": "pdfs/anatomy.pdf"
+  },
+  {
+    "title": "Medical Physiology",
+    "author": "Guyton",
+    "ddc": "612",
+    "accession": "1002",
+    "pdf": "pdfs/physiology.pdf"
+  },
+  {
+    "title": "General Pathology",
+    "author": "Robbins",
+    "ddc": "616",
+    "accession": "1003",
+    "pdf": "pdfs/pathology.pdf"
+  }
+]
