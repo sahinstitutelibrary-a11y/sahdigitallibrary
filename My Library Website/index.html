@@ -1,0 +1,102 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAH Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">SAH</div>
+  <div>
+    <h1>SAH Digital Library</h1>
+    <p>Your Gateway to Knowledge</p>
+  </div>
+</header>
+
+<nav class="navbar">
+  <a href="#home">Home</a>
+  <a href="#catalog">Book Catalog</a>
+  <a href="#pdfs">PDF Books</a>
+  <a href="#services">Student Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <h2>Welcome to SAH Digital Library</h2>
+    <p>Explore books, search library records and discover knowledge.</p>
+    <a class="main-button" href="#catalog">Explore Books</a>
+  </section>
+
+  <section id="catalog" class="section">
+    <h2>Book Catalog</h2>
+    <p>Search books by title, author, DDC or accession number.</p>
+
+    <div class="search-box">
+      <select id="searchType">
+        <option value="all">All Fields</option>
+        <option value="title">Book Title</option>
+        <option value="author">Author</option>
+        <option value="ddc">DDC Number</option>
+        <option value="accession">Accession Number</option>
+      </select>
+
+      <input id="searchInput"
+        type="search"
+        placeholder="Enter book details...">
+
+      <button id="searchButton">Search</button>
+    </div>
+
+    <p id="resultCount" class="result-count"></p>
+    <div id="bookResults" class="book-grid">
+      <p>Loading books...</p>
+    </div>
+  </section>
+
+  <section id="pdfs" class="section">
+    <h2>Digital PDF Books</h2>
+    <p>Read available digital books online.</p>
+    <div id="pdfResults" class="book-grid"></div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Student Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Book Search</h3>
+        <p>Find books using library information.</p>
+      </div>
+      <div class="service-card">
+        <h3>Digital Reading</h3>
+        <p>Access authorized digital books.</p>
+      </div>
+      <div class="service-card">
+        <h3>Library Guidance</h3>
+        <p>Get information about library resources.</p>
+      </div>
+      <div class="service-card">
+        <h3>Research Support</h3>
+        <p>Explore resources for academic study.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>SAH Digital Library</p>
+    <p>Library Information and Student Support</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 SAH Digital Library. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
